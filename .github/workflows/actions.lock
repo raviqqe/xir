@@ -12,7 +12,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'bnjbvr/cargo-machete@v0.10.1'
         - 'raviqqe/cargo-cache@v1.0.5'
-        - 'raviqqe/markdown-link-check@v1.0.5'
+        - 'raviqqe/muffy@v0.5.12'
         - 'streetsidesoftware/cspell-action@v10.0.0'
 dependencies:
     'actions/cache@v6.1.0':
@@ -30,11 +30,6 @@ dependencies:
         commit: 'sha1-431e75731b681a69a4cfdeb1315b505778bb5c70'
         owner_id: 1180019
         repo_id: 420777439
-    'lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411':
-        ref: 'v2.8.0'
-        commit: 'sha1-8646ba30535128ac92d33dfc9133794bfdd9b411'
-        owner_id: 74027027
-        repo_id: 320929718
     'raviqqe/cargo-cache@v1.0.5':
         ref: 'v1.0.5'
         commit: 'sha1-5cddd5ecf7f81487428a900dd257e07497dd86c4'
@@ -42,13 +37,13 @@ dependencies:
         repo_id: 743024449
         uses:
             - 'actions/cache@v6.1.0'
-    'raviqqe/markdown-link-check@v1.0.5':
-        ref: 'v1.0.5'
-        commit: 'sha1-7cc7ee84bd8a34196095dc004324cd7c134c01f7'
+    'raviqqe/muffy@v0.5.12':
+        ref: 'v0.5.12'
+        commit: 'sha1-fd5d831655a595eeae114a9178e8f04af4bd286a'
         owner_id: 9584358
-        repo_id: 629874716
+        repo_id: 972941557
         uses:
-            - 'lycheeverse/lychee-action@8646ba30535128ac92d33dfc9133794bfdd9b411'
+            - 'actions/cache@v6.1.0'
     'rust-lang/crates-io-auth-action@v1.0.6':
         ref: 'v1.0.6'
         commit: 'sha1-3268eb413133e2960fa4ae0e963ca76380c54cd9'
